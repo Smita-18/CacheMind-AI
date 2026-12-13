@@ -58,19 +58,19 @@ The cost-aware ML policy reduced total database retrieval time by about **10%** 
 ## Screenshots
 
 ### Overview: live metrics
-![Overview](docs/screenshots/overview.png)
+![Overview](docs/screenshots/overview tab ml_cost.png)
 
 ### Cache Explorer: cached objects with ML reuse probabilities
-![Explorer](docs/screenshots/explorer.png)
+![Explorer](docs/screenshots/explorer 2.png)
 
 ### Simulation
-![Simulation](docs/screenshots/simulation.png)
+![Simulation](docs/screenshots/simulation tab.png)
 
 ### Model Monitor
-![Monitor](docs/screenshots/monitor.png)
+![Monitor](docs/screenshots/monitor tab 1 lru.png)
 
 ### API documentation
-![API](docs/screenshots/api.png)
+![API](docs/screenshots/backend 4.png)
 
 ---
 
@@ -187,7 +187,7 @@ docker compose stop
 ## Limitations
 - The Twitter traces have no real database latency, so retrieval cost was simulated in offline tests. The live app measures real PostgreSQL time.
 - The live dashboard uses simulated traffic. The real-trace results come from offline replay in the notebook.
-- The model was trained on one cluster. Testing on more workloads would strengthen the results.
+- The model was trained on two cluster. Testing on more workloads would strengthen the results.
 
 ## Future work
 - Automatic model retraining after drift
@@ -197,5 +197,5 @@ docker compose stop
 ---
 
 ## Author
-**Your Name**, M.Tech CSE
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+Smita Mehetre, M.Tech CSE
+[GitHub]https://github.com/Smita-18 · [LinkedIn]https://www.linkedin.com/in/smita-mehetre/
