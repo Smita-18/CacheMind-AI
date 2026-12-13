@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+redis
+psycopg2-binary
+xgboost
+scikit-learn
+numpy
+faker
+requests
+river
