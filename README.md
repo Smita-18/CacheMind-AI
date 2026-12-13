@@ -58,19 +58,19 @@ The cost-aware ML policy reduced total database retrieval time by about **10%** 
 ## Screenshots
 
 ### Overview: live metrics
-![Overview](docs/screenshots/overview tab ml_cost.png)
+![Overview](docs/screenshots/overview%20tab%20ml_cost.png)
 
 ### Cache Explorer: cached objects with ML reuse probabilities
-![Explorer](docs/screenshots/explorer 2.png)
+![Explorer](docs/screenshots/explorer%202.png)
 
 ### Simulation
-![Simulation](docs/screenshots/simulation tab.png)
+![Simulation](docs/screenshots/simulation%20tab.png)
 
 ### Model Monitor
-![Monitor](docs/screenshots/monitor tab 1 lru.png)
+![Monitor](docs/screenshots/monitor%20tab%201%20lru.png)
 
 ### API documentation
-![API](docs/screenshots/backend 4.png)
+![API](docs/screenshots/backend%204.png)
 
 ---
 
